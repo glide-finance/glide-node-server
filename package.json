@@ -1,7 +1,7 @@
 {
   "license": "MIT",
   "scripts": {
-    "start:phantz": "node phantz.js > output.log"
+    "start:phantz": "node phantz.js"
   },
   "devDependencies": {
     "axios": "^0.24.0",
